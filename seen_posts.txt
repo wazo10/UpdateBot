@@ -766,3 +766,10 @@
 2026-11-29|https://www.espn.com/soccer/match/_/gameId/401876394/lens-angers
 2026-11-29|https://www.espn.com/soccer/match/_/gameId/401876388/troyes-nice
 2026-11-29|https://www.espn.com/soccer/match/_/gameId/401876387/lorient-paris-saint-germain
+2026-11-29|https://www.espn.com/nhl/game/_/gameId/401892814/flames-rangers
+2026-11-29|https://www.espn.com/nhl/game/_/gameId/401892815/maple-leafs-penguins
+2026-11-29|https://www.espn.com/nhl/game/_/gameId/401892820/sharks-avalanche
+2026-11-29|https://www.espn.com/nhl/game/_/gameId/401892821/ducks-kings
+2026-11-29|https://www.espn.com/nhl/game/_/gameId/401892822/oilers-kraken
+2026-11-29|https://www.espn.com/soccer/match/_/gameId/401933721/fc-dallas-portland-timbers
+2026-11-29|https://www.espn.com/soccer/match/_/gameId/401875031/fiorentina-udinese
