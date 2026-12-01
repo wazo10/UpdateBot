@@ -12,3 +12,14 @@
 2026-12-01|https://www.espn.com/soccer/match/_/gameId/401933717/real-salt-lake-vancouver-whitecaps
 2026-12-01|https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130
 2026-12-01|https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130
+2026-12-01|https://www.espn.com/nba/game/_/gameId/401910063/thunder-nets
+2026-12-01|https://www.espn.com/nba/game/_/gameId/401910064/lakers-rockets
+2026-12-01|https://www.espn.com/nba/game/_/gameId/401910065/celtics-mavericks
+2026-12-01|https://www.espn.com/nba/game/_/gameId/401910066/spurs-bucks
+2026-12-01|https://www.espn.com/nba/game/_/gameId/401910067/pelicans-kings
+2026-12-01|https://www.espn.com/nhl/game/_/gameId/401892826/hurricanes-rangers
+2026-12-01|https://www.espn.com/nhl/game/_/gameId/401892828/flyers-maple-leafs
+2026-12-01|https://www.espn.com/nhl/game/_/gameId/401892829/blackhawks-jets
+2026-12-01|https://www.espn.com/nhl/game/_/gameId/401892830/canadiens-mammoth
+2026-12-01|https://www.espn.com/nfl/game/_/gameId/401873094/panthers-buccaneers
+2026-12-01|https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201
