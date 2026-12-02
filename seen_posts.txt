@@ -23,3 +23,16 @@
 2026-12-01|https://www.espn.com/nhl/game/_/gameId/401892830/canadiens-mammoth
 2026-12-01|https://www.espn.com/nfl/game/_/gameId/401873094/panthers-buccaneers
 2026-12-01|https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201
+2026-12-02|https://www.espn.com/nba/game/_/gameId/401910068/pacers-cavaliers
+2026-12-02|https://www.espn.com/nba/game/_/gameId/401910069/grizzlies-76ers
+2026-12-02|https://www.espn.com/nba/game/_/gameId/401910070/hawks-heat
+2026-12-02|https://www.espn.com/nba/game/_/gameId/401910071/knicks-bulls
+2026-12-02|https://www.espn.com/nba/game/_/gameId/401910072/raptors-rockets
+2026-12-02|https://www.espn.com/nba/game/_/gameId/401910073/clippers-suns
+2026-12-02|https://www.espn.com/nba/game/_/gameId/401910075/jazz-warriors
+2026-12-02|https://www.espn.com/nba/game/_/gameId/401910074/timberwolves-trail-blazers
+2026-12-02|https://www.espn.com/nhl/game/_/gameId/401892831/flames-red-wings
+2026-12-02|https://www.espn.com/nhl/game/_/gameId/401892833/panthers-islanders
+2026-12-02|https://www.espn.com/nhl/game/_/gameId/401892832/sharks-devils
+2026-12-02|https://www.espn.com/nhl/game/_/gameId/401892837/stars-kraken
+2026-12-02|https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201
