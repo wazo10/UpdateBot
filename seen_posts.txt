@@ -91,3 +91,15 @@
 2026-12-05|https://www.espn.com/nhl/game/_/gameId/401892856/blackhawks-blues
 2026-12-05|https://www.espn.com/nhl/game/_/gameId/401892857/sabres-canucks
 2026-12-05|https://www.espn.com/nhl/game/_/gameId/401892858/kraken-ducks
+2026-12-05|https://www.espn.com/soccer/match/_/gameId/401884712/hamburg-sv-1-fc-union-berlin
+2026-12-05|https://www.espn.com/soccer/match/_/gameId/401884716/borussia-monchengladbach-bayer-leverkusen
+2026-12-05|https://www.espn.com/soccer/match/_/gameId/401884713/fc-cologne-fc-augsburg
+2026-12-05|https://www.espn.com/soccer/match/_/gameId/401884717/mainz-rb-leipzig
+2026-12-05|https://www.espn.com/soccer/match/_/gameId/401884715/tsg-hoffenheim-sc-freiburg
+2026-12-05|https://www.espn.com/soccer/match/_/gameId/401879213/liverpool-chelsea
+2026-12-05|https://www.espn.com/soccer/match/_/gameId/401879216/hull-city-afc-bournemouth
+2026-12-05|https://www.espn.com/soccer/match/_/gameId/401879215/crystal-palace-aston-villa
+2026-12-05|https://www.espn.com/soccer/match/_/gameId/401879211/ipswich-town-leeds-united
+2026-12-05|https://www.espn.com/soccer/match/_/gameId/401882780/deportivo-racing-santander
+2026-12-05|https://www.espn.com/soccer/match/_/gameId/401882779/levante-rayo-vallecano
+2026-12-05|https://www.espn.com/soccer/match/_/gameId/401874975/como-monza
