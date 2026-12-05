@@ -81,3 +81,7 @@
 2026-12-04|https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203
 2026-12-04|https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203
 2026-12-04|https://www.espn.com/f1/race/_/id/600057451
+2026-12-05|https://www.espn.com/soccer/match/_/gameId/401884718/sc-paderborn-07-bayern-munich
+2026-12-05|https://www.espn.com/soccer/match/_/gameId/401882786/espanyol-alaves
+2026-12-05|https://www.espn.com/soccer/match/_/gameId/401874984/as-roma-bologna
+2026-12-05|https://www.espn.com/soccer/match/_/gameId/401876378/paris-saint-germain-toulouse
