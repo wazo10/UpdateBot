@@ -85,3 +85,9 @@
 2026-12-05|https://www.espn.com/soccer/match/_/gameId/401882786/espanyol-alaves
 2026-12-05|https://www.espn.com/soccer/match/_/gameId/401874984/as-roma-bologna
 2026-12-05|https://www.espn.com/soccer/match/_/gameId/401876378/paris-saint-germain-toulouse
+2026-12-05|https://www.espn.com/nba/game/_/gameId/401909450/76ers-hawks
+2026-12-05|https://www.espn.com/nba/game/_/gameId/401909451/spurs-mavericks
+2026-12-05|https://www.espn.com/nhl/game/_/gameId/401892855/sharks-islanders
+2026-12-05|https://www.espn.com/nhl/game/_/gameId/401892856/blackhawks-blues
+2026-12-05|https://www.espn.com/nhl/game/_/gameId/401892857/sabres-canucks
+2026-12-05|https://www.espn.com/nhl/game/_/gameId/401892858/kraken-ducks
