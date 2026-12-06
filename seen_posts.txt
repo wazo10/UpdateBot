@@ -118,3 +118,13 @@
 2026-12-05|https://www.espn.com/soccer/match/_/gameId/401874788/lecce-napoli
 2026-12-05|https://www.espn.com/soccer/match/_/gameId/401876384/aj-auxerre-lille
 2026-12-05|https://www.espn.com/soccer/match/_/gameId/401876381/le-mans-paris-fc
+2026-12-06|https://www.espn.com/nba/game/_/gameId/401909452/celtics-pistons
+2026-12-06|https://www.espn.com/nhl/game/_/gameId/401892864/lightning-senators
+2026-12-06|https://www.espn.com/nhl/game/_/gameId/401892865/avalanche-rangers
+2026-12-06|https://www.espn.com/nhl/game/_/gameId/401892866/maple-leafs-hurricanes
+2026-12-06|https://www.espn.com/nhl/game/_/gameId/401892867/jets-golden-knights
+2026-12-06|https://www.espn.com/nhl/game/_/gameId/401892868/flyers-wild
+2026-12-06|https://www.espn.com/soccer/match/_/gameId/401937601/columbus-crew-new-england-revolution
+2026-12-06|https://www.espn.com/soccer/match/_/gameId/401876382/angers-as-monaco
+2026-12-06|https://www.espn.com/soccer/match/_/gameId/401876385/le-havre-ac-lens
+2026-12-06|https://www.espn.com/soccer/match/_/gameId/401876379/lorient-strasbourg
