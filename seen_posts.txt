@@ -128,3 +128,7 @@
 2026-12-06|https://www.espn.com/soccer/match/_/gameId/401876382/angers-as-monaco
 2026-12-06|https://www.espn.com/soccer/match/_/gameId/401876385/le-havre-ac-lens
 2026-12-06|https://www.espn.com/soccer/match/_/gameId/401876379/lorient-strasbourg
+2026-12-06|https://www.espn.com/nba/game/_/gameId/401909453/grizzlies-trail-blazers
+2026-12-06|https://www.espn.com/nhl/game/_/gameId/401892869/mammoth-kings
+2026-12-06|https://www.espn.com/nhl/game/_/gameId/401892870/stars-canucks
+2026-12-06|https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206
