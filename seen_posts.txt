@@ -149,3 +149,16 @@
 2026-12-06|https://www.espn.com/soccer/match/_/gameId/401875017/torino-genoa
 2026-12-06|https://www.espn.com/soccer/match/_/gameId/401875006/udinese-juventus
 2026-12-06|https://www.espn.com/soccer/match/_/gameId/401876380/brest-stade-rennais
+2026-12-07|https://www.espn.com/nba/game/_/gameId/401937096/suns-rockets
+2026-12-07|https://www.espn.com/nba/game/_/gameId/401937097/bucks-jazz
+2026-12-07|https://www.espn.com/nba/game/_/gameId/401937098/magic-cavaliers
+2026-12-07|https://www.espn.com/nba/game/_/gameId/401937099/wizards-knicks
+2026-12-07|https://www.espn.com/nba/game/_/gameId/401937100/clippers-timberwolves
+2026-12-07|https://www.espn.com/nba/game/_/gameId/401937101/lakers-thunder
+2026-12-07|https://www.espn.com/nhl/game/_/gameId/401892871/sharks-penguins
+2026-12-07|https://www.espn.com/nhl/game/_/gameId/401892872/predators-blues
+2026-12-07|https://www.espn.com/nhl/game/_/gameId/401892874/oilers-blackhawks
+2026-12-07|https://www.espn.com/nfl/game/_/gameId/401873097/bengals-browns
+2026-12-07|https://www.espn.com/nfl/game/_/gameId/401873103/dolphins-broncos
+2026-12-07|https://www.espn.com/soccer/match/_/gameId/401937600/st-louis-city-sc-fc-dallas
+2026-12-07|https://www.espn.com/soccer/match/_/gameId/401875029/atalanta-lazio
