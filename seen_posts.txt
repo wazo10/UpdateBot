@@ -190,3 +190,14 @@
 2026-12-08|https://www.espn.com/nhl/game/_/gameId/401892879/devils-rangers
 2026-12-08|https://www.espn.com/nhl/game/_/gameId/401892880/capitals-canucks
 2026-12-08|https://www.espn.com/nfl/game/_/gameId/401873108/cowboys-seahawks
+2026-12-08|https://www.espn.com/soccer/match/_/gameId/401915290/feyenoord-rotterdam-viking-fk
+2026-12-08|https://www.espn.com/soccer/match/_/gameId/401915372/sabah-fk-villarreal
+2026-12-08|https://www.espn.com/soccer/match/_/gameId/401915289/galatasaray-aek-athens
+2026-12-08|https://www.espn.com/soccer/match/_/gameId/401915288/sporting-cp-as-roma
+2026-12-08|https://www.espn.com/soccer/match/_/gameId/401915286/paris-saint-germain-aston-villa
+2026-12-08|https://www.espn.com/soccer/match/_/gameId/401915285/manchester-city-barcelona
+2026-12-08|https://www.espn.com/soccer/match/_/gameId/401915284/slavia-prague-bayern-munich
+2026-12-08|https://www.espn.com/soccer/match/_/gameId/401915371/rb-leipzig-manchester-united
+2026-12-08|https://www.espn.com/soccer/match/_/gameId/401915287/club-brugge-napoli
+2026-12-08|https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208
+2026-12-08|https://news.mit.edu/2026/bridging-mining-innovation-and-operations-1208
