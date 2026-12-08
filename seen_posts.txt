@@ -177,3 +177,8 @@
 2026-12-07|https://www.espn.com/soccer/match/_/gameId/401876377/lyon-troyes
 2026-12-07|https://www.espn.com/soccer/match/_/gameId/401876383/nice-marseille
 2026-12-07|https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207
+2026-12-08|https://www.espn.com/nhl/game/_/gameId/401892877/avalanche-islanders
+2026-12-08|https://www.espn.com/soccer/match/_/gameId/401882778/malaga-sevilla
+2026-12-08|https://www.espn.com/soccer/match/_/gameId/401875011/sassuolo-venezia
+2026-12-08|https://www.espn.com/soccer/match/_/gameId/401875107/cagliari-fiorentina
+2026-12-08|https://news.mit.edu/2026/following-the-question-ellen-roche-1207
