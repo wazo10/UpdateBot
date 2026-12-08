@@ -182,3 +182,11 @@
 2026-12-08|https://www.espn.com/soccer/match/_/gameId/401875011/sassuolo-venezia
 2026-12-08|https://www.espn.com/soccer/match/_/gameId/401875107/cagliari-fiorentina
 2026-12-08|https://news.mit.edu/2026/following-the-question-ellen-roche-1207
+2026-12-08|https://www.espn.com/nba/game/_/gameId/401937103/heat-pacers
+2026-12-08|https://www.espn.com/nba/game/_/gameId/401937104/hornets-raptors
+2026-12-08|https://www.espn.com/nba/game/_/gameId/401937105/nets-bulls
+2026-12-08|https://www.espn.com/nba/game/_/gameId/401937106/warriors-pelicans
+2026-12-08|https://www.espn.com/nhl/game/_/gameId/401892878/blue-jackets-lightning
+2026-12-08|https://www.espn.com/nhl/game/_/gameId/401892879/devils-rangers
+2026-12-08|https://www.espn.com/nhl/game/_/gameId/401892880/capitals-canucks
+2026-12-08|https://www.espn.com/nfl/game/_/gameId/401873108/cowboys-seahawks
