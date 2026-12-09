@@ -201,3 +201,16 @@
 2026-12-08|https://www.espn.com/soccer/match/_/gameId/401915287/club-brugge-napoli
 2026-12-08|https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208
 2026-12-08|https://news.mit.edu/2026/bridging-mining-innovation-and-operations-1208
+2026-12-09|https://www.espn.com/nba/game/_/gameId/401937079/celtics-hawks
+2026-12-09|https://www.espn.com/nba/game/_/gameId/401937080/spurs-grizzlies
+2026-12-09|https://www.espn.com/nhl/game/_/gameId/401892881/golden-knights-canadiens
+2026-12-09|https://www.espn.com/nhl/game/_/gameId/401892882/ducks-senators
+2026-12-09|https://www.espn.com/nhl/game/_/gameId/401892883/bruins-panthers
+2026-12-09|https://www.espn.com/nhl/game/_/gameId/401892885/rangers-hurricanes
+2026-12-09|https://www.espn.com/nhl/game/_/gameId/401892887/flyers-jets
+2026-12-09|https://www.espn.com/nhl/game/_/gameId/401892884/blackhawks-penguins
+2026-12-09|https://www.espn.com/nhl/game/_/gameId/401892886/avalanche-blues
+2026-12-09|https://www.espn.com/nhl/game/_/gameId/401892888/predators-flames
+2026-12-09|https://www.espn.com/nhl/game/_/gameId/401892889/oilers-wild
+2026-12-09|https://www.espn.com/nhl/game/_/gameId/401892890/kraken-sharks
+2026-12-09|https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209
