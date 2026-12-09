@@ -214,3 +214,17 @@
 2026-12-09|https://www.espn.com/nhl/game/_/gameId/401892889/oilers-wild
 2026-12-09|https://www.espn.com/nhl/game/_/gameId/401892890/kraken-sharks
 2026-12-09|https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209
+2026-12-09|https://www.espn.com/soccer/match/_/gameId/401882849/athletic-club-rayo-vallecano
+2026-12-09|https://www.espn.com/soccer/match/_/gameId/401915283/como-real-betis
+2026-12-09|https://www.espn.com/soccer/match/_/gameId/401915282/shakhtar-donetsk-slovan-bratislava
+2026-12-09|https://www.espn.com/soccer/match/_/gameId/401915367/real-madrid-arsenal
+2026-12-09|https://www.espn.com/soccer/match/_/gameId/401915368/internazionale-borussia-dortmund
+2026-12-09|https://www.espn.com/soccer/match/_/gameId/401915281/fenerbahce-lask-linz
+2026-12-09|https://www.espn.com/soccer/match/_/gameId/401915370/bodoglimt-lens
+2026-12-09|https://www.espn.com/soccer/match/_/gameId/401915369/fc-porto-liverpool
+2026-12-09|https://www.espn.com/soccer/match/_/gameId/401915366/atletico-madrid-psv-eindhoven
+2026-12-09|https://www.espn.com/soccer/match/_/gameId/401915365/lille-vfb-stuttgart
+2026-12-09|https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209
+2026-12-09|https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209
+2026-12-09|https://news.mit.edu/2026/how-soil-microbe-defends-itself-toxin-filled-environment-1209
+2026-12-09|https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209
