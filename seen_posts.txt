@@ -228,3 +228,8 @@
 2026-12-09|https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209
 2026-12-09|https://news.mit.edu/2026/how-soil-microbe-defends-itself-toxin-filled-environment-1209
 2026-12-09|https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209
+2026-12-10|https://www.espn.com/nhl/game/_/gameId/401892891/red-wings-devils
+2026-12-10|https://www.espn.com/nhl/game/_/gameId/401892892/maple-leafs-stars
+2026-12-10|https://www.espn.com/nhl/game/_/gameId/401892893/sharks-kings
+2026-12-10|https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210
+2026-12-10|https://news.mit.edu/2026/no-gps-no-problem-1210
