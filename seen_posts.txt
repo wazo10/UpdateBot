@@ -249,3 +249,14 @@
 2026-12-11|https://www.espn.com/nhl/game/_/gameId/401892901/blackhawks-jets
 2026-12-11|https://news.mit.edu/2026/mit-advances-leadership-intersection-energy-innovation-public-policy-1210
 2026-12-11|https://news.mit.edu/2026/sophia-henneberg-shu-heng-shao-receive-doe-early-career-awards-1210
+2026-12-11|https://www.espn.com/nba/game/_/gameId/401937113/thunder-suns
+2026-12-11|https://www.espn.com/nba/game/_/gameId/401937114/nuggets-warriors
+2026-12-11|https://www.espn.com/nba/game/_/gameId/401937115/jazz-lakers
+2026-12-11|https://www.espn.com/nba/game/_/gameId/401937116/timberwolves-kings
+2026-12-11|https://www.espn.com/nba/game/_/gameId/401937117/rockets-clippers
+2026-12-11|https://www.espn.com/nhl/game/_/gameId/401892896/golden-knights-senators
+2026-12-11|https://www.espn.com/nhl/game/_/gameId/401892899/flames-islanders
+2026-12-11|https://www.espn.com/nhl/game/_/gameId/401892900/wild-blue-jackets
+2026-12-11|https://www.espn.com/nhl/game/_/gameId/401892902/blues-mammoth
+2026-12-11|https://www.espn.com/nhl/game/_/gameId/401892903/predators-canucks
+2026-12-11|https://news.mit.edu/2026/from-earth-new-view-of-universe-1211
