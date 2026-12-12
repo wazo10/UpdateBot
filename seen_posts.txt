@@ -260,3 +260,12 @@
 2026-12-11|https://www.espn.com/nhl/game/_/gameId/401892902/blues-mammoth
 2026-12-11|https://www.espn.com/nhl/game/_/gameId/401892903/predators-canucks
 2026-12-11|https://news.mit.edu/2026/from-earth-new-view-of-universe-1211
+2026-12-12|https://www.espn.com/nba/game/_/gameId/401909456/spurs-celtics
+2026-12-12|https://www.espn.com/nhl/game/_/gameId/401892905/rangers-red-wings
+2026-12-12|https://www.espn.com/nhl/game/_/gameId/401892906/flames-flyers
+2026-12-12|https://www.espn.com/nhl/game/_/gameId/401892907/islanders-hurricanes
+2026-12-12|https://www.espn.com/nhl/game/_/gameId/401892908/kings-sharks
+2026-12-12|https://www.espn.com/soccer/match/_/gameId/401884704/schalke-04-hamburg-sv
+2026-12-12|https://www.espn.com/soccer/match/_/gameId/401882773/sevilla-elche
+2026-12-12|https://www.espn.com/soccer/match/_/gameId/401874775/frosinone-udinese
+2026-12-12|https://news.mit.edu/2026/olivier-de-weck-named-head-department-aeronautics-astronautics-1211
