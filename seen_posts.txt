@@ -340,3 +340,13 @@
 2026-12-14|https://www.espn.com/soccer/match/_/gameId/401875007/as-roma-lazio
 2026-12-14|https://www.espn.com/soccer/match/_/gameId/401875028/ac-milan-napoli
 2026-12-14|https://www.espn.com/soccer/match/_/gameId/401876368/marseille-lyon
+2026-12-15|https://www.espn.com/nba/game/_/gameId/401910104/raptors-hornets
+2026-12-15|https://www.espn.com/nba/game/_/gameId/401910105/nets-pistons
+2026-12-15|https://www.espn.com/nba/game/_/gameId/401910106/76ers-magic
+2026-12-15|https://www.espn.com/nhl/game/_/gameId/401892926/sabres-senators
+2026-12-15|https://www.espn.com/soccer/match/_/gameId/401879205/tottenham-hotspur-hull-city
+2026-12-15|https://www.espn.com/soccer/match/_/gameId/401882772/celta-vigo-espanyol
+2026-12-15|https://www.espn.com/soccer/match/_/gameId/401875032/genoa-atalanta
+2026-12-15|https://www.espn.com/soccer/match/_/gameId/401874783/monza-juventus
+2026-12-15|https://news.mit.edu/2026/professor-emeritus-c-forbes-dewey-jr-fundamental-discoveries-cardiovascular-biology-1214
+2026-12-15|https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214
