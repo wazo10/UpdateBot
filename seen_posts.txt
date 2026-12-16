@@ -366,3 +366,17 @@
 2026-12-15|https://news.mit.edu/2026/mack-cleveland-using-computational-materials-science-engineer-higher-burnup-fuels-1215
 2026-12-15|https://news.mit.edu/2026/no-application-required-edgerton-center-1215
 2026-12-15|https://news.mit.edu/2026/mit-consulting-group-club-has-undergrads-solving-real-business-problems-leading-companies-1215
+2026-12-16|https://www.espn.com/nba/game/_/gameId/401910115/spurs-cavaliers
+2026-12-16|https://www.espn.com/nba/game/_/gameId/401910116/nuggets-trail-blazers
+2026-12-16|https://www.espn.com/nhl/game/_/gameId/401892931/panthers-bruins
+2026-12-16|https://www.espn.com/nhl/game/_/gameId/401892932/flames-sabres
+2026-12-16|https://www.espn.com/nhl/game/_/gameId/401892934/rangers-devils
+2026-12-16|https://www.espn.com/nhl/game/_/gameId/401892935/lightning-penguins
+2026-12-16|https://www.espn.com/nhl/game/_/gameId/401892936/hurricanes-blue-jackets
+2026-12-16|https://www.espn.com/nhl/game/_/gameId/401892933/kings-red-wings
+2026-12-16|https://www.espn.com/nhl/game/_/gameId/401892937/jets-blues
+2026-12-16|https://www.espn.com/nhl/game/_/gameId/401892938/kraken-predators
+2026-12-16|https://www.espn.com/nhl/game/_/gameId/401892939/maple-leafs-wild
+2026-12-16|https://www.espn.com/nhl/game/_/gameId/401892940/islanders-mammoth
+2026-12-16|https://www.espn.com/nhl/game/_/gameId/401892941/capitals-stars
+2026-12-16|https://news.mit.edu/2026/chase-vanias-turns-imagination-into-purpose-1216
