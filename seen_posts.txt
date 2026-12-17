@@ -392,3 +392,9 @@
 2026-12-17|https://www.espn.com/nba/game/_/gameId/401910127/kings-thunder
 2026-12-17|https://www.espn.com/nhl/game/_/gameId/401892942/rangers-flyers
 2026-12-17|https://www.espn.com/nhl/game/_/gameId/401892943/islanders-avalanche
+2026-12-17|https://waymo.com/blog/2026/12/fia5star/
+2026-12-17|https://www.espn.com/nba/game/_/gameId/401910126/knicks-pelicans
+2026-12-17|https://www.espn.com/nba/game/_/gameId/401910128/bucks-rockets
+2026-12-17|https://www.espn.com/nba/game/_/gameId/401910129/lakers-timberwolves
+2026-12-17|https://www.espn.com/nhl/game/_/gameId/401892944/canucks-ducks
+2026-12-17|https://www.espn.com/nhl/game/_/gameId/401892945/sharks-golden-knights
