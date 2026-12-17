@@ -380,3 +380,15 @@
 2026-12-16|https://www.espn.com/nhl/game/_/gameId/401892940/islanders-mammoth
 2026-12-16|https://www.espn.com/nhl/game/_/gameId/401892941/capitals-stars
 2026-12-16|https://news.mit.edu/2026/chase-vanias-turns-imagination-into-purpose-1216
+2026-12-17|https://www.espn.com/nba/game/_/gameId/401910117/wizards-celtics
+2026-12-17|https://www.espn.com/nba/game/_/gameId/401910118/clippers-hornets
+2026-12-17|https://www.espn.com/nba/game/_/gameId/401910119/suns-pistons
+2026-12-17|https://www.espn.com/nba/game/_/gameId/401910120/warriors-pacers
+2026-12-17|https://www.espn.com/nba/game/_/gameId/401910121/cavaliers-magic
+2026-12-17|https://www.espn.com/nba/game/_/gameId/401910122/mavericks-nets
+2026-12-17|https://www.espn.com/nba/game/_/gameId/401910123/spurs-raptors
+2026-12-17|https://www.espn.com/nba/game/_/gameId/401910124/jazz-bulls
+2026-12-17|https://www.espn.com/nba/game/_/gameId/401910125/heat-grizzlies
+2026-12-17|https://www.espn.com/nba/game/_/gameId/401910127/kings-thunder
+2026-12-17|https://www.espn.com/nhl/game/_/gameId/401892942/rangers-flyers
+2026-12-17|https://www.espn.com/nhl/game/_/gameId/401892943/islanders-avalanche
