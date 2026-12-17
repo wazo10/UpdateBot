@@ -398,3 +398,5 @@
 2026-12-17|https://www.espn.com/nba/game/_/gameId/401910129/lakers-timberwolves
 2026-12-17|https://www.espn.com/nhl/game/_/gameId/401892944/canucks-ducks
 2026-12-17|https://www.espn.com/nhl/game/_/gameId/401892945/sharks-golden-knights
+2026-12-17|https://news.mit.edu/2026/gang-chen-delivers-dresselhaus-lecture-thermal-materials-1217
+2026-12-17|https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217
