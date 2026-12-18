@@ -412,3 +412,7 @@
 2026-12-18|https://www.espn.com/nhl/game/_/gameId/401892952/stars-oilers
 2026-12-18|https://www.espn.com/nhl/game/_/gameId/401892953/hurricanes-mammoth
 2026-12-18|https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers
+2026-12-18|https://news.mit.edu/2026/aeroastro-alumni-propel-gels-engineering-project-management-1208
+2026-12-18|https://news.mit.edu/2026/harry-tuller-upside-of-defects-lessons-from-50-years-at-mit-1218
+2026-12-18|https://news.mit.edu/2026/four-mit-students-named-2027-marshall-scholars-1218
+2026-12-18|https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218
