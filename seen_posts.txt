@@ -400,3 +400,15 @@
 2026-12-17|https://www.espn.com/nhl/game/_/gameId/401892945/sharks-golden-knights
 2026-12-17|https://news.mit.edu/2026/gang-chen-delivers-dresselhaus-lecture-thermal-materials-1217
 2026-12-17|https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217
+2026-12-18|https://www.espn.com/nba/game/_/gameId/401910130/trail-blazers-pacers
+2026-12-18|https://www.espn.com/nba/game/_/gameId/401910131/mavericks-76ers
+2026-12-18|https://www.espn.com/nba/game/_/gameId/401910132/hawks-nuggets
+2026-12-18|https://www.espn.com/nhl/game/_/gameId/401892946/blues-bruins
+2026-12-18|https://www.espn.com/nhl/game/_/gameId/401892947/flames-lightning
+2026-12-18|https://www.espn.com/nhl/game/_/gameId/401892949/kings-penguins
+2026-12-18|https://www.espn.com/nhl/game/_/gameId/401892950/red-wings-capitals
+2026-12-18|https://www.espn.com/nhl/game/_/gameId/401892951/kraken-blue-jackets
+2026-12-18|https://www.espn.com/nhl/game/_/gameId/401892948/maple-leafs-devils
+2026-12-18|https://www.espn.com/nhl/game/_/gameId/401892952/stars-oilers
+2026-12-18|https://www.espn.com/nhl/game/_/gameId/401892953/hurricanes-mammoth
+2026-12-18|https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers
