@@ -416,3 +416,7 @@
 2026-12-18|https://news.mit.edu/2026/harry-tuller-upside-of-defects-lessons-from-50-years-at-mit-1218
 2026-12-18|https://news.mit.edu/2026/four-mit-students-named-2027-marshall-scholars-1218
 2026-12-18|https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218
+2026-12-18|https://www.espn.com/nhl/game/_/gameId/401891810/blackhawks-senators
+2026-12-18|https://www.espn.com/soccer/match/_/gameId/401884700/werder-bremen-bayern-munich
+2026-12-18|https://www.espn.com/soccer/match/_/gameId/401875016/lazio-frosinone
+2026-12-18|https://www.espn.com/soccer/match/_/gameId/401874996/internazionale-lecce
