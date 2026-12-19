@@ -450,3 +450,9 @@
 2026-12-19|https://www.espn.com/soccer/match/_/gameId/401879199/hull-city-manchester-city
 2026-12-19|https://www.espn.com/soccer/match/_/gameId/401882758/racing-santander-sevilla
 2026-12-19|https://www.espn.com/soccer/match/_/gameId/401882757/espanyol-valencia
+2026-12-19|https://www.espn.com/nhl/game/_/gameId/401892961/bruins-devils
+2026-12-19|https://www.espn.com/soccer/match/_/gameId/401884699/borussia-dortmund-rb-leipzig
+2026-12-19|https://www.espn.com/soccer/match/_/gameId/401879200/tottenham-hotspur-liverpool
+2026-12-19|https://www.espn.com/soccer/match/_/gameId/401882760/villarreal-osasuna
+2026-12-19|https://www.espn.com/soccer/match/_/gameId/401874973/parma-sassuolo
+2026-12-19|https://www.espn.com/soccer/match/_/gameId/401875044/como-ac-milan
