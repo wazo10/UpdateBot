@@ -456,3 +456,6 @@
 2026-12-19|https://www.espn.com/soccer/match/_/gameId/401882760/villarreal-osasuna
 2026-12-19|https://www.espn.com/soccer/match/_/gameId/401874973/parma-sassuolo
 2026-12-19|https://www.espn.com/soccer/match/_/gameId/401875044/como-ac-milan
+2026-12-19|https://www.espn.com/nhl/game/_/gameId/401892962/flames-panthers
+2026-12-19|https://www.espn.com/soccer/match/_/gameId/401882762/real-sociedad-barcelona
+2026-12-19|https://www.espn.com/soccer/match/_/gameId/401874813/juventus-as-roma
