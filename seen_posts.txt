@@ -438,3 +438,5 @@
 2026-12-19|https://www.espn.com/nhl/game/_/gameId/401892954/canadiens-sabres
 2026-12-19|https://www.espn.com/nhl/game/_/gameId/401892958/ducks-wild
 2026-12-19|https://www.espn.com/nhl/game/_/gameId/401892959/hurricanes-avalanche
+2026-12-19|https://www.espn.com/nhl/game/_/gameId/401892960/islanders-golden-knights
+2026-12-19|https://www.espn.com/soccer/match/_/gameId/401938809/new-england-revolution-vancouver-whitecaps
