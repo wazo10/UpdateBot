@@ -440,3 +440,13 @@
 2026-12-19|https://www.espn.com/nhl/game/_/gameId/401892959/hurricanes-avalanche
 2026-12-19|https://www.espn.com/nhl/game/_/gameId/401892960/islanders-golden-knights
 2026-12-19|https://www.espn.com/soccer/match/_/gameId/401938809/new-england-revolution-vancouver-whitecaps
+2026-12-19|https://www.espn.com/soccer/match/_/gameId/401884698/eintracht-frankfurt-bayer-leverkusen
+2026-12-19|https://www.espn.com/soccer/match/_/gameId/401884696/sc-paderborn-07-fc-augsburg
+2026-12-19|https://www.espn.com/soccer/match/_/gameId/401884695/fc-cologne-mainz
+2026-12-19|https://www.espn.com/soccer/match/_/gameId/401884692/hamburg-sv-sv-elversberg
+2026-12-19|https://www.espn.com/soccer/match/_/gameId/401879203/newcastle-united-brentford
+2026-12-19|https://www.espn.com/soccer/match/_/gameId/401878740/coventry-city-afc-bournemouth
+2026-12-19|https://www.espn.com/soccer/match/_/gameId/401879201/fulham-leeds-united
+2026-12-19|https://www.espn.com/soccer/match/_/gameId/401879199/hull-city-manchester-city
+2026-12-19|https://www.espn.com/soccer/match/_/gameId/401882758/racing-santander-sevilla
+2026-12-19|https://www.espn.com/soccer/match/_/gameId/401882757/espanyol-valencia
