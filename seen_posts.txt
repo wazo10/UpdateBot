@@ -489,3 +489,13 @@
 2026-12-20|https://www.espn.com/soccer/match/_/gameId/401882766/elche-alaves
 2026-12-20|https://www.espn.com/soccer/match/_/gameId/401882761/levante-getafe
 2026-12-20|https://www.espn.com/soccer/match/_/gameId/401875045/udinese-genoa
+2026-12-20|https://www.espn.com/nba/game/_/gameId/401910149/wizards-nets
+2026-12-20|https://www.espn.com/nba/game/_/gameId/401910150/rockets-raptors
+2026-12-20|https://www.espn.com/nba/game/_/gameId/401910151/suns-grizzlies
+2026-12-20|https://www.espn.com/nfl/game/_/gameId/401873133/dolphins-packers
+2026-12-20|https://www.espn.com/nfl/game/_/gameId/401873131/colts-titans
+2026-12-20|https://www.espn.com/nfl/game/_/gameId/401873130/browns-giants
+2026-12-20|https://www.espn.com/nfl/game/_/gameId/401873128/ravens-steelers
+2026-12-20|https://www.espn.com/nfl/game/_/gameId/401873134/saints-buccaneers
+2026-12-20|https://www.espn.com/nfl/game/_/gameId/401873127/falcons-commanders
+2026-12-20|https://www.espn.com/nfl/game/_/gameId/401873132/jaguars-texans
