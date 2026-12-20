@@ -472,3 +472,13 @@
 2026-12-20|https://www.espn.com/nhl/game/_/gameId/401892968/stars-jets
 2026-12-20|https://www.espn.com/nhl/game/_/gameId/401892969/sharks-canucks
 2026-12-20|https://www.espn.com/nfl/game/_/gameId/401873126/bears-bills
+2026-12-20|https://www.espn.com/nhl/game/_/gameId/401891811/senators-blackhawks
+2026-12-20|https://www.espn.com/soccer/match/_/gameId/401884697/vfb-stuttgart-sc-freiburg
+2026-12-20|https://www.espn.com/soccer/match/_/gameId/401878739/ipswich-town-brighton-hove-albion
+2026-12-20|https://www.espn.com/soccer/match/_/gameId/401879198/everton-nottingham-forest
+2026-12-20|https://www.espn.com/soccer/match/_/gameId/401878738/crystal-palace-sunderland
+2026-12-20|https://www.espn.com/soccer/match/_/gameId/401882759/malaga-rayo-vallecano
+2026-12-20|https://www.espn.com/soccer/match/_/gameId/401882764/atletico-madrid-celta-vigo
+2026-12-20|https://www.espn.com/soccer/match/_/gameId/401874836/bologna-fiorentina
+2026-12-20|https://www.espn.com/soccer/match/_/gameId/401874785/cagliari-torino
+2026-12-20|https://www.espn.com/soccer/match/_/gameId/401875118/monza-venezia
