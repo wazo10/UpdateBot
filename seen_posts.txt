@@ -482,3 +482,10 @@
 2026-12-20|https://www.espn.com/soccer/match/_/gameId/401874836/bologna-fiorentina
 2026-12-20|https://www.espn.com/soccer/match/_/gameId/401874785/cagliari-torino
 2026-12-20|https://www.espn.com/soccer/match/_/gameId/401875118/monza-venezia
+2026-12-20|https://www.espn.com/nhl/game/_/gameId/401892970/flyers-bruins
+2026-12-20|https://www.espn.com/soccer/match/_/gameId/401884694/tsg-hoffenheim-1-fc-union-berlin
+2026-12-20|https://www.espn.com/soccer/match/_/gameId/401884693/borussia-monchengladbach-schalke-04
+2026-12-20|https://www.espn.com/soccer/match/_/gameId/401879204/manchester-united-arsenal
+2026-12-20|https://www.espn.com/soccer/match/_/gameId/401882766/elche-alaves
+2026-12-20|https://www.espn.com/soccer/match/_/gameId/401882761/levante-getafe
+2026-12-20|https://www.espn.com/soccer/match/_/gameId/401875045/udinese-genoa
