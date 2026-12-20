@@ -459,3 +459,6 @@
 2026-12-19|https://www.espn.com/nhl/game/_/gameId/401892962/flames-panthers
 2026-12-19|https://www.espn.com/soccer/match/_/gameId/401882762/real-sociedad-barcelona
 2026-12-19|https://www.espn.com/soccer/match/_/gameId/401874813/juventus-as-roma
+2026-12-20|https://www.espn.com/nba/game/_/gameId/401910145/trail-blazers-hornets
+2026-12-20|https://www.espn.com/nhl/game/_/gameId/401892963/mammoth-oilers
+2026-12-20|https://www.espn.com/nfl/game/_/gameId/401873125/seahawks-eagles
