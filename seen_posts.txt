@@ -511,3 +511,13 @@
 2026-12-21|https://www.espn.com/nhl/game/_/gameId/401892976/ducks-oilers
 2026-12-21|https://www.espn.com/nfl/game/_/gameId/401873135/jets-cardinals
 2026-12-21|https://www.espn.com/nfl/game/_/gameId/401873136/cowboys-rams
+2026-12-21|https://www.espn.com/nba/game/_/gameId/401910156/pistons-celtics
+2026-12-21|https://www.espn.com/nba/game/_/gameId/401910157/warriors-bucks
+2026-12-21|https://www.espn.com/nba/game/_/gameId/401910158/pacers-clippers
+2026-12-21|https://www.espn.com/nhl/game/_/gameId/401892977/kraken-avalanche
+2026-12-21|https://www.espn.com/nfl/game/_/gameId/401873129/bengals-panthers
+2026-12-21|https://www.espn.com/nfl/game/_/gameId/401873137/broncos-raiders
+2026-12-21|https://www.espn.com/nfl/game/_/gameId/401873138/lions-vikings
+2026-12-21|https://www.espn.com/soccer/match/_/gameId/401882763/real-madrid-deportivo
+2026-12-21|https://www.espn.com/soccer/match/_/gameId/401874777/napoli-atalanta
+2026-12-21|https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221
