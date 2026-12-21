@@ -499,3 +499,15 @@
 2026-12-20|https://www.espn.com/nfl/game/_/gameId/401873134/saints-buccaneers
 2026-12-20|https://www.espn.com/nfl/game/_/gameId/401873127/falcons-commanders
 2026-12-20|https://www.espn.com/nfl/game/_/gameId/401873132/jaguars-texans
+2026-12-21|https://www.espn.com/nba/game/_/gameId/401910152/jazz-cavaliers
+2026-12-21|https://www.espn.com/nba/game/_/gameId/401910153/kings-heat
+2026-12-21|https://www.espn.com/nba/game/_/gameId/401910154/thunder-hawks
+2026-12-21|https://www.espn.com/nba/game/_/gameId/401910155/spurs-pelicans
+2026-12-21|https://www.espn.com/nhl/game/_/gameId/401892971/lightning-red-wings
+2026-12-21|https://www.espn.com/nhl/game/_/gameId/401892973/stars-jets
+2026-12-21|https://www.espn.com/nhl/game/_/gameId/401892972/kings-sabres
+2026-12-21|https://www.espn.com/nhl/game/_/gameId/401892974/predators-devils
+2026-12-21|https://www.espn.com/nhl/game/_/gameId/401892975/rangers-islanders
+2026-12-21|https://www.espn.com/nhl/game/_/gameId/401892976/ducks-oilers
+2026-12-21|https://www.espn.com/nfl/game/_/gameId/401873135/jets-cardinals
+2026-12-21|https://www.espn.com/nfl/game/_/gameId/401873136/cowboys-rams
