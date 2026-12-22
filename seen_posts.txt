@@ -521,3 +521,7 @@
 2026-12-21|https://www.espn.com/soccer/match/_/gameId/401882763/real-madrid-deportivo
 2026-12-21|https://www.espn.com/soccer/match/_/gameId/401874777/napoli-atalanta
 2026-12-21|https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221
+2026-12-22|https://www.espn.com/nhl/game/_/gameId/401892978/capitals-maple-leafs
+2026-12-22|https://www.espn.com/soccer/match/_/gameId/401879202/aston-villa-chelsea
+2026-12-22|https://www.espn.com/soccer/match/_/gameId/401882765/real-betis-athletic-club
+2026-12-22|https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221
