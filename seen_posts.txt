@@ -538,3 +538,7 @@
 2026-12-22|https://www.espn.com/nhl/game/_/gameId/401892979/blues-panthers
 2026-12-22|https://www.espn.com/nhl/game/_/gameId/401892980/blue-jackets-flyers
 2026-12-22|https://www.espn.com/nhl/game/_/gameId/401892982/hurricanes-golden-knights
+2026-12-22|https://waymo.com/blog/2026/12/2026-year-in-review/
+2026-12-22|https://www.espn.com/nhl/game/_/gameId/401892981/mammoth-canucks
+2026-12-22|https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs
+2026-12-22|https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222
