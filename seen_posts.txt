@@ -525,3 +525,16 @@
 2026-12-22|https://www.espn.com/soccer/match/_/gameId/401879202/aston-villa-chelsea
 2026-12-22|https://www.espn.com/soccer/match/_/gameId/401882765/real-betis-athletic-club
 2026-12-22|https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221
+2026-12-22|https://www.espn.com/nba/game/_/gameId/401910159/76ers-hornets
+2026-12-22|https://www.espn.com/nba/game/_/gameId/401910160/knicks-cavaliers
+2026-12-22|https://www.espn.com/nba/game/_/gameId/401910161/kings-magic
+2026-12-22|https://www.espn.com/nba/game/_/gameId/401910162/trail-blazers-nets
+2026-12-22|https://www.espn.com/nba/game/_/gameId/401910163/bulls-heat
+2026-12-22|https://www.espn.com/nba/game/_/gameId/401910164/suns-timberwolves
+2026-12-22|https://www.espn.com/nba/game/_/gameId/401910165/grizzlies-pelicans
+2026-12-22|https://www.espn.com/nba/game/_/gameId/401910166/bucks-spurs
+2026-12-22|https://www.espn.com/nba/game/_/gameId/401910167/pacers-lakers
+2026-12-22|https://www.espn.com/nba/game/_/gameId/401910168/nuggets-clippers
+2026-12-22|https://www.espn.com/nhl/game/_/gameId/401892979/blues-panthers
+2026-12-22|https://www.espn.com/nhl/game/_/gameId/401892980/blue-jackets-flyers
+2026-12-22|https://www.espn.com/nhl/game/_/gameId/401892982/hurricanes-golden-knights
