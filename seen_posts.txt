@@ -559,3 +559,4 @@
 2026-12-23|https://www.espn.com/nhl/game/_/gameId/401892991/kings-wild
 2026-12-23|https://www.espn.com/nhl/game/_/gameId/401892993/golden-knights-ducks
 2026-12-23|https://www.espn.com/nhl/game/_/gameId/401892992/sharks-kraken
+2026-12-23|https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223
