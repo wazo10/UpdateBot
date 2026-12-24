@@ -560,3 +560,13 @@
 2026-12-23|https://www.espn.com/nhl/game/_/gameId/401892993/golden-knights-ducks
 2026-12-23|https://www.espn.com/nhl/game/_/gameId/401892992/sharks-kraken
 2026-12-23|https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223
+2026-12-24|https://www.espn.com/nba/game/_/gameId/401910172/pistons-hawks
+2026-12-24|https://www.espn.com/nba/game/_/gameId/401910173/hornets-magic
+2026-12-24|https://www.espn.com/nba/game/_/gameId/401910174/cavaliers-wizards
+2026-12-24|https://www.espn.com/nba/game/_/gameId/401910175/trail-blazers-celtics
+2026-12-24|https://www.espn.com/nba/game/_/gameId/401910176/spurs-nets
+2026-12-24|https://www.espn.com/nba/game/_/gameId/401910177/bulls-heat
+2026-12-24|https://www.espn.com/nba/game/_/gameId/401910178/jazz-knicks
+2026-12-24|https://www.espn.com/nba/game/_/gameId/401910179/rockets-76ers
+2026-12-24|https://www.espn.com/nba/game/_/gameId/401910180/raptors-grizzlies
+2026-12-24|https://www.espn.com/nba/game/_/gameId/401910183/pacers-suns
