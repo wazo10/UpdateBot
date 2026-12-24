@@ -570,3 +570,9 @@
 2026-12-24|https://www.espn.com/nba/game/_/gameId/401910179/rockets-76ers
 2026-12-24|https://www.espn.com/nba/game/_/gameId/401910180/raptors-grizzlies
 2026-12-24|https://www.espn.com/nba/game/_/gameId/401910183/pacers-suns
+2026-12-24|https://www.espn.com/nba/game/_/gameId/401910181/timberwolves-bucks
+2026-12-24|https://www.espn.com/nba/game/_/gameId/401910182/thunder-pelicans
+2026-12-24|https://www.espn.com/nba/game/_/gameId/401910184/nuggets-lakers
+2026-12-24|https://www.espn.com/nba/game/_/gameId/401910185/mavericks-kings
+2026-12-24|https://www.espn.com/nba/game/_/gameId/401910186/warriors-clippers
+2026-12-24|https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224
