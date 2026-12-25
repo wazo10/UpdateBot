@@ -577,3 +577,6 @@
 2026-12-24|https://www.espn.com/nba/game/_/gameId/401910186/warriors-clippers
 2026-12-24|https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224
 2026-12-25|https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles
+2026-12-25|https://www.espn.com/nba/game/_/gameId/401909097/spurs-knicks
+2026-12-25|https://www.espn.com/nba/game/_/gameId/401909098/heat-celtics
+2026-12-25|https://www.espn.com/nfl/game/_/gameId/401873141/packers-bears
