@@ -591,3 +591,6 @@
 2026-12-26|https://www.espn.com/soccer/match/_/gameId/401879196/brentford-ipswich-town
 2026-12-26|https://www.espn.com/soccer/match/_/gameId/401878731/afc-bournemouth-tottenham-hotspur
 2026-12-26|https://www.espn.com/soccer/match/_/gameId/401878733/liverpool-hull-city
+2026-12-26|https://www.espn.com/nba/game/_/gameId/401910187/trail-blazers-wizards
+2026-12-26|https://www.espn.com/nba/game/_/gameId/401910188/hornets-hawks
+2026-12-26|https://www.espn.com/soccer/match/_/gameId/401878732/manchester-city-newcastle-united
