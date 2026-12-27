@@ -594,3 +594,9 @@
 2026-12-26|https://www.espn.com/nba/game/_/gameId/401910187/trail-blazers-wizards
 2026-12-26|https://www.espn.com/nba/game/_/gameId/401910188/hornets-hawks
 2026-12-26|https://www.espn.com/soccer/match/_/gameId/401878732/manchester-city-newcastle-united
+2026-12-27|https://www.espn.com/nba/game/_/gameId/401910189/pacers-jazz
+2026-12-27|https://www.espn.com/nba/game/_/gameId/401910190/pelicans-nets
+2026-12-27|https://www.espn.com/nba/game/_/gameId/401910191/raptors-magic
+2026-12-27|https://www.espn.com/nhl/game/_/gameId/401892994/lightning-panthers
+2026-12-27|https://www.espn.com/nhl/game/_/gameId/401892996/devils-sabres
+2026-12-27|https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts
