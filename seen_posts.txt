@@ -612,3 +612,5 @@
 2026-12-27|https://www.espn.com/nhl/game/_/gameId/401893002/canucks-flames
 2026-12-27|https://www.espn.com/nhl/game/_/gameId/401893003/mammoth-kings
 2026-12-27|https://www.espn.com/nhl/game/_/gameId/401893004/golden-knights-sharks
+2026-12-27|https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings
+2026-12-27|https://www.espn.com/soccer/match/_/gameId/401878736/chelsea-coventry-city
