@@ -600,3 +600,15 @@
 2026-12-27|https://www.espn.com/nhl/game/_/gameId/401892994/lightning-panthers
 2026-12-27|https://www.espn.com/nhl/game/_/gameId/401892996/devils-sabres
 2026-12-27|https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts
+2026-12-27|https://www.espn.com/nba/game/_/gameId/401910192/pistons-bulls
+2026-12-27|https://www.espn.com/nba/game/_/gameId/401910193/suns-mavericks
+2026-12-27|https://www.espn.com/nba/game/_/gameId/401910194/grizzlies-clippers
+2026-12-27|https://www.espn.com/nhl/game/_/gameId/401892995/islanders-bruins
+2026-12-27|https://www.espn.com/nhl/game/_/gameId/401892997/maple-leafs-canadiens
+2026-12-27|https://www.espn.com/nhl/game/_/gameId/401892999/penguins-hurricanes
+2026-12-27|https://www.espn.com/nhl/game/_/gameId/401893000/red-wings-predators
+2026-12-27|https://www.espn.com/nhl/game/_/gameId/401893001/jets-wild
+2026-12-27|https://www.espn.com/nhl/game/_/gameId/401892998/blue-jackets-capitals
+2026-12-27|https://www.espn.com/nhl/game/_/gameId/401893002/canucks-flames
+2026-12-27|https://www.espn.com/nhl/game/_/gameId/401893003/mammoth-kings
+2026-12-27|https://www.espn.com/nhl/game/_/gameId/401893004/golden-knights-sharks
