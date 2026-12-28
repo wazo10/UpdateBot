@@ -615,3 +615,13 @@
 2026-12-27|https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings
 2026-12-27|https://www.espn.com/soccer/match/_/gameId/401878736/chelsea-coventry-city
 2026-12-27|https://www.espn.com/soccer/match/_/gameId/401879195/nottingham-forest-manchester-united
+2026-12-28|https://www.espn.com/nba/game/_/gameId/401910195/thunder-rockets
+2026-12-28|https://www.espn.com/nhl/game/_/gameId/401893005/flyers-blackhawks
+2026-12-28|https://www.espn.com/nfl/game/_/gameId/401873146/buccaneers-falcons
+2026-12-28|https://www.espn.com/nfl/game/_/gameId/401873150/chargers-dolphins
+2026-12-28|https://www.espn.com/nfl/game/_/gameId/401873148/cardinals-saints
+2026-12-28|https://www.espn.com/nfl/game/_/gameId/401873151/patriots-jets
+2026-12-28|https://www.espn.com/nfl/game/_/gameId/401873144/panthers-steelers
+2026-12-28|https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens
+2026-12-28|https://www.espn.com/nfl/game/_/gameId/401873152/titans-raiders
+2026-12-28|https://www.espn.com/soccer/match/_/gameId/401878735/arsenal-crystal-palace
