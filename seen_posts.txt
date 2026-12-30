@@ -676,3 +676,6 @@
 2026-12-30|https://www.espn.com/nhl/game/_/gameId/401893024/golden-knights-blackhawks
 2026-12-30|https://www.espn.com/nhl/game/_/gameId/401893026/blues-avalanche
 2026-12-30|https://www.espn.com/nhl/game/_/gameId/401893028/flyers-kraken
+2026-12-30|https://www.espn.com/nhl/game/_/gameId/401893025/sharks-flames
+2026-12-30|https://www.espn.com/nhl/game/_/gameId/401893027/devils-mammoth
+2026-12-30|https://www.espn.com/nhl/game/_/gameId/401893029/maple-leafs-ducks
