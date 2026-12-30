@@ -659,3 +659,9 @@
 2026-12-29|https://www.espn.com/soccer/match/_/gameId/401879190/leeds-united-hull-city
 2026-12-29|https://www.espn.com/soccer/match/_/gameId/401879186/brighton-hove-albion-tottenham-hotspur
 2026-12-29|https://www.espn.com/soccer/match/_/gameId/401879192/manchester-city-everton
+2026-12-30|https://www.espn.com/nba/game/_/gameId/401910211/bulls-hawks
+2026-12-30|https://www.espn.com/nba/game/_/gameId/401910212/magic-hornets
+2026-12-30|https://www.espn.com/nba/game/_/gameId/401910213/clippers-pacers
+2026-12-30|https://www.espn.com/nhl/game/_/gameId/401893019/blue-jackets-canadiens
+2026-12-30|https://www.espn.com/nhl/game/_/gameId/401893020/stars-senators
+2026-12-30|https://www.espn.com/nhl/game/_/gameId/401893023/hurricanes-penguins
