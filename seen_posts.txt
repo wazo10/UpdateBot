@@ -679,3 +679,10 @@
 2026-12-30|https://www.espn.com/nhl/game/_/gameId/401893025/sharks-flames
 2026-12-30|https://www.espn.com/nhl/game/_/gameId/401893027/devils-mammoth
 2026-12-30|https://www.espn.com/nhl/game/_/gameId/401893029/maple-leafs-ducks
+2026-12-30|https://www.espn.com/soccer/match/_/gameId/401878730/brentford-coventry-city
+2026-12-30|https://www.espn.com/soccer/match/_/gameId/401879193/afc-bournemouth-crystal-palace
+2026-12-30|https://www.espn.com/soccer/match/_/gameId/401879191/arsenal-fulham
+2026-12-30|https://www.espn.com/soccer/match/_/gameId/401879188/sunderland-manchester-united
+2026-12-30|https://www.espn.com/soccer/match/_/gameId/401879187/nottingham-forest-newcastle-united
+2026-12-30|https://www.espn.com/soccer/match/_/gameId/401879194/liverpool-aston-villa
+2026-12-30|https://www.espn.com/soccer/match/_/gameId/401879189/chelsea-ipswich-town
