@@ -665,3 +665,14 @@
 2026-12-30|https://www.espn.com/nhl/game/_/gameId/401893019/blue-jackets-canadiens
 2026-12-30|https://www.espn.com/nhl/game/_/gameId/401893020/stars-senators
 2026-12-30|https://www.espn.com/nhl/game/_/gameId/401893023/hurricanes-penguins
+2026-12-30|https://www.espn.com/nba/game/_/gameId/401910214/heat-mavericks
+2026-12-30|https://www.espn.com/nba/game/_/gameId/401910215/spurs-grizzlies
+2026-12-30|https://www.espn.com/nba/game/_/gameId/401910216/bucks-thunder
+2026-12-30|https://www.espn.com/nba/game/_/gameId/401910217/nets-trail-blazers
+2026-12-30|https://www.espn.com/nba/game/_/gameId/401910218/76ers-kings
+2026-12-30|https://www.espn.com/nba/game/_/gameId/401910219/rockets-lakers
+2026-12-30|https://www.espn.com/nhl/game/_/gameId/401893021/predators-lightning
+2026-12-30|https://www.espn.com/nhl/game/_/gameId/401893022/red-wings-rangers
+2026-12-30|https://www.espn.com/nhl/game/_/gameId/401893024/golden-knights-blackhawks
+2026-12-30|https://www.espn.com/nhl/game/_/gameId/401893026/blues-avalanche
+2026-12-30|https://www.espn.com/nhl/game/_/gameId/401893028/flyers-kraken
