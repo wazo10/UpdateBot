@@ -690,3 +690,10 @@
 2026-12-31|https://www.espn.com/nba/game/_/gameId/401910221/wizards-raptors
 2026-12-31|https://www.espn.com/nhl/game/_/gameId/401893030/capitals-islanders
 2026-12-31|https://www.espn.com/nhl/game/_/gameId/401893031/sabres-panthers
+2026-12-31|https://www.espn.com/nba/game/_/gameId/401910222/celtics-bulls
+2026-12-31|https://www.espn.com/nba/game/_/gameId/401910223/76ers-suns
+2026-12-31|https://www.espn.com/nba/game/_/gameId/401910224/knicks-jazz
+2026-12-31|https://www.espn.com/nba/game/_/gameId/401910225/rockets-warriors
+2026-12-31|https://www.espn.com/nhl/game/_/gameId/401893032/oilers-bruins
+2026-12-31|https://www.espn.com/nhl/game/_/gameId/401893033/kraken-canucks
+2026-12-31|https://www.espn.com/nhl/game/_/gameId/401893034/maple-leafs-kings
