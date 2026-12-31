@@ -697,3 +697,4 @@
 2026-12-31|https://www.espn.com/nhl/game/_/gameId/401893032/oilers-bruins
 2026-12-31|https://www.espn.com/nhl/game/_/gameId/401893033/kraken-canucks
 2026-12-31|https://www.espn.com/nhl/game/_/gameId/401893034/maple-leafs-kings
+2026-12-31|https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231
