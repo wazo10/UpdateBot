@@ -686,3 +686,7 @@
 2026-12-30|https://www.espn.com/soccer/match/_/gameId/401879187/nottingham-forest-newcastle-united
 2026-12-30|https://www.espn.com/soccer/match/_/gameId/401879194/liverpool-aston-villa
 2026-12-30|https://www.espn.com/soccer/match/_/gameId/401879189/chelsea-ipswich-town
+2026-12-31|https://www.espn.com/nba/game/_/gameId/401910220/pelicans-pistons
+2026-12-31|https://www.espn.com/nba/game/_/gameId/401910221/wizards-raptors
+2026-12-31|https://www.espn.com/nhl/game/_/gameId/401893030/capitals-islanders
+2026-12-31|https://www.espn.com/nhl/game/_/gameId/401893031/sabres-panthers
