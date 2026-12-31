@@ -698,3 +698,12 @@
 2026-12-31|https://www.espn.com/nhl/game/_/gameId/401893033/kraken-canucks
 2026-12-31|https://www.espn.com/nhl/game/_/gameId/401893034/maple-leafs-kings
 2026-12-31|https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231
+2026-12-31|https://www.espn.com/nba/game/_/gameId/401910226/spurs-hornets
+2026-12-31|https://www.espn.com/nba/game/_/gameId/401910227/bucks-hawks
+2026-12-31|https://www.espn.com/nba/game/_/gameId/401910228/clippers-cavaliers
+2026-12-31|https://www.espn.com/nba/game/_/gameId/401910229/magic-pacers
+2026-12-31|https://www.espn.com/nhl/game/_/gameId/401893035/penguins-senators
+2026-12-31|https://www.espn.com/nhl/game/_/gameId/401893036/hurricanes-red-wings
+2026-12-31|https://www.espn.com/nhl/game/_/gameId/401893037/canadiens-lightning
+2026-12-31|https://www.espn.com/nhl/game/_/gameId/401893038/capitals-blue-jackets
+2026-12-31|https://www.espn.com/nhl/game/_/gameId/401893039/blues-golden-knights
