@@ -14,3 +14,6 @@
 2027-01-01|https://www.espn.com/nhl/game/_/gameId/401891812/avalanche-mammoth
 2027-01-01|https://www.espn.com/nhl/game/_/gameId/401893040/jets-flames
 2027-01-01|https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231
+2027-01-01|https://www.espn.com/nba/game/_/gameId/401910234/knicks-suns
+2027-01-01|https://www.espn.com/nhl/game/_/gameId/401893041/rangers-stars
+2027-01-01|https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals
