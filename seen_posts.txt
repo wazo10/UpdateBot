@@ -17,3 +17,9 @@
 2027-01-01|https://www.espn.com/nba/game/_/gameId/401910234/knicks-suns
 2027-01-01|https://www.espn.com/nhl/game/_/gameId/401893041/rangers-stars
 2027-01-01|https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals
+2027-01-02|https://www.espn.com/nba/game/_/gameId/401910235/spurs-wizards
+2027-01-02|https://www.espn.com/nhl/game/_/gameId/401893042/panthers-predators
+2027-01-02|https://www.espn.com/nhl/game/_/gameId/401893043/bruins-blackhawks
+2027-01-02|https://www.espn.com/nhl/game/_/gameId/401893044/devils-ducks
+2027-01-02|https://www.espn.com/nhl/game/_/gameId/401893045/flyers-sharks
+2027-01-02|https://www.espn.com/soccer/match/_/gameId/401879182/everton-leeds-united
