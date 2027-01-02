@@ -29,3 +29,5 @@
 2027-01-02|https://www.espn.com/nba/game/_/gameId/401910239/mavericks-rockets
 2027-01-02|https://www.espn.com/nba/game/_/gameId/401910240/celtics-jazz
 2027-01-02|https://www.espn.com/nhl/game/_/gameId/401893046/wild-penguins
+2027-01-02|https://www.espn.com/soccer/match/_/gameId/401878728/manchester-united-brighton-hove-albion
+2027-01-02|https://www.espn.com/soccer/match/_/gameId/401875057/genoa-cagliari
