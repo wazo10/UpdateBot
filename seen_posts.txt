@@ -23,3 +23,9 @@
 2027-01-02|https://www.espn.com/nhl/game/_/gameId/401893044/devils-ducks
 2027-01-02|https://www.espn.com/nhl/game/_/gameId/401893045/flyers-sharks
 2027-01-02|https://www.espn.com/soccer/match/_/gameId/401879182/everton-leeds-united
+2027-01-02|https://www.espn.com/nba/game/_/gameId/401910236/magic-pistons
+2027-01-02|https://www.espn.com/nba/game/_/gameId/401910237/clippers-raptors
+2027-01-02|https://www.espn.com/nba/game/_/gameId/401910238/76ers-bucks
+2027-01-02|https://www.espn.com/nba/game/_/gameId/401910239/mavericks-rockets
+2027-01-02|https://www.espn.com/nba/game/_/gameId/401910240/celtics-jazz
+2027-01-02|https://www.espn.com/nhl/game/_/gameId/401893046/wild-penguins
